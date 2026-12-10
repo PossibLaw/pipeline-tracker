@@ -4,7 +4,7 @@
 
 Drop in the shared pipeline sheet, typos and all. Duplicate rows merge, stage names line up, amounts and dates read the same way, and deals that have gone quiet surface on their own.
 
-[Watch the one-minute film](https://youtu.be/nYM2yIagPLo) · [Try it live](https://salcarranza.com/build/pipeline-tracker)
+[Watch the one-minute film](https://youtu.be/A4kxjj4p0XY) · [Try it live](https://salcarranza.com/build/pipeline-tracker)
 
 ![The board built from the sample sheet: stage funnel, owners, a going-cold banner, five totals and a column per stage](docs/board.png)
 
